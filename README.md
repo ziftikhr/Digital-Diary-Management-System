@@ -52,10 +52,3 @@ This is first-year coursework, kept as it was written:
 - Input is read with `gets()` and unbounded `scanf()`, so very long input can overflow buffers.
 - It runs only on Windows.
 
-## Team Trident
-
-| Member | Main contributions |
-| --- | --- |
-| Iftikhr Zakir | Journal, achievements, personal info |
-| Md. Nuh Islam | Login, reminders, schedule |
-| Md. Raiyan Ibrahim | Signup, search by date, savings calculator |
