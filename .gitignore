@@ -1,0 +1,11 @@
+# Build output
+*.exe
+*.o
+build/
+
+# Editor settings (machine-specific paths)
+.vscode/
+
+# Course slides: contain student IDs
+DMS.pdf
+DMS.pptx
